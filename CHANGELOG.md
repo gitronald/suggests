@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.6] - 2026-12-30
+
 ### Changed
 
 - No change to the package itself. The packages locked for its development are updated, with a security fix for filelock.
@@ -162,7 +164,8 @@ First tagged release.
 - Replaced the root logger with a package-scoped logger
 - Use the full `beautifulsoup4` package name in dependencies
 
-[Unreleased]: https://github.com/gitronald/suggests/compare/v0.4.5...HEAD
+[Unreleased]: https://github.com/gitronald/suggests/compare/v0.4.6...HEAD
+[0.4.6]: https://github.com/gitronald/suggests/compare/v0.4.5...v0.4.6
 [0.4.5]: https://github.com/gitronald/suggests/compare/v0.4.4...v0.4.5
 [0.4.4]: https://github.com/gitronald/suggests/compare/v0.4.3...v0.4.4
 [0.4.3]: https://github.com/gitronald/suggests/compare/v0.4.2...v0.4.3
